@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM WEBSITE</title>
+    <link rel="icon" type="image/x-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzspylsk7-FOcloXBiRtjBtk80YrxHunbk4LhHCVuweNNL1ArL1Y_mLqs&s">
+    <style>
+  .title{
+  background: linear-gradient(90deg, #ff0000, #444);
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  top: 0;
+  z-index: 1000;
+        }
+.navbar {
+  background: linear-gradient(90deg, #222, #444);
+  padding: 15px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.navbar a:hover {
+  background: #ffcc00;
+  color: #222;
+}
+
+.navbar a:active,
+.navbar a:focus {
+  background: #ff9900;
+  color: #fff;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: bisque;
+  background-size: cover; 
+}
+#TIMINGS h3 {
+  margin-bottom: 20px;
+  color: #ff4d4d;
+  letter-spacing: 2px;
+}
+
+#TIMINGS table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background: rgba(153, 74, 74, 0.764);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#TIMINGS th {
+  background: #005eff;
+  color: white;
+  padding: 12px;
+  font-size: 20px;
+}
+
+#TIMINGS td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  font-size: 18px;
+}
+
+#TIMINGS tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.1);
+}#SERVICES {
+  padding: 40px;
+  text-align: center;
+}
+
+.section-title {
+  color: red;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.service-box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  background: #fff;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.service-box img {
+  width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.service-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  border: 5px solid #ff4d4d;
+  background: #21f0f0;
+  color:blue;
+}#TRAINERS {
+  padding: 40px;
+  text-align: center;
+}
+
+.section-title {
+  color: red;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.trainers-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.trainer-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  background: #fff;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.trainer-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  border: 5px solid #ff4d4d;
+  color: #21f0f0;
+}
+
+.trainer-card:hover img {
+  transform: scale(1.1); 
+}
+
+.trainer-card h4 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.trainer-card p {
+  font-size: 16px;
+  color: #555;
+}
+.contact-section {
+  padding: 40px;
+  text-align: center;
+  background: #f9f9f9;
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-section h3 {
+  color: red;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact-section p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+.contact-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff4d4d;
+  outline: none;
+  box-shadow: 0 0 6px rgba(255,77,77,0.5);
+}
+
+.contact-form input[type="submit"] {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form input[type="submit"]:hover {
+  background: #cc0000;
+}
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  margin: 0 5px;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.video-bg {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-bg video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+.video-bg .overlay {
+  position: relative;
+  color: white;
+  text-align: center;
+  top: 40%;
+  font-size: 36px;
+  font-weight: bold;
+} 
+    </style>
+</head>
+<body>
+    <div>
+        <div class="title"><h2 style="text-align: center;"> VARDHAN FITNESS CENTER</h2></div>
+    <div class="navbar">
+        <!--nav bar-->
+        <a href="#HOMEPAGE" target="_blank">HOME</a>
+        <a href="#SERVICES">SERVICES</a>
+        <a href="#TRAINERS">TRAINERS</a>
+        <a href="#TIMINGS">GYM TIMINGS</a>
+        <a href="#CONTACT">CONTACT US</a>
+    </div>
+    <!--home page-->
+    <div id="HOMEPAGE">
+        <h1  style="text-align: center; color: red;" >HOME PAGE</h1>
+        <p style="text-align: center;"> Welcome to Vardhan Fitness Center – where strength meets discipline. Achieve your fitness goals with my gym.
+            <div class="video-bg">
+  <video autoplay muted loop>
+    <source src="/images/gym.mp4" type="video/mp4">
+  </video>
+  <div class="overlay">
+    <h1>Welcome to Vardhan Fitness Center</h1>
+  </div>
+</div>
+       <p style="text-align: center;"> <q>Train Hard. Stay Fit. Be Unstoppable.</q></p>
+    </div>
+    <!--services-->
+    <div id="SERVICES">
+  <h3 class="section-title">SERVICES</h3>
+  <div class="services-container">
+    
+    <div class="service-box">
+      <h3>Weight Training</h3>
+      <p>Gain healthy weight and build strong muscles with personalized workout routines, proper diet, and expert guidance.</p>
+      <img src="/images/weight.jpeg" alt="Weight Training">
+    </div>
+
+    <div class="service-box">
+      <h3>Cardio Training</h3>
+      <p>Improve stamina, burn calories, and strengthen your heart with cardio workouts including running, cycling, and HIIT.</p>
+      <img src="/images/cardio.jpeg" alt="Cardio">
+    </div>
+
+    <div class="service-box">
+      <h3>Yoga & Flexibility</h3>
+      <p>Enhance flexibility, balance, and mental wellness through guided yoga sessions, breathing exercises, meditation, and regular practice.</p>
+      <img src="/images/yoga.jpeg" alt="Yoga">
+    </div>
+
+    <div class="service-box">
+      <h3>Personal Training</h3>
+      <p>Receive one-on-one guidance from certified trainers with customized workout plans and motivation to achieve your fitness goals.</p>
+      <img src="/images/personal.jpeg" alt="Trainer">
+    </div>
+
+    <div class="service-box">
+      <h3>Diet & Nutrition</h3>
+      <p>Get personalized diet plans to support weight gain, muscle building, or fat loss, ensuring proper nutrition for success.</p>
+      <img src="/images/diet.jpeg" alt="Diet">
+    </div>
+
+  </div>
+</div>
+    <!--trainers-->
+<div id="TRAINERS">
+  <h3 class="section-title">TRAINERS</h3>
+  <div class="trainers-container">
+    
+    <div class="trainer-card">
+      <h4>Trainer 1</h4>
+      <img src="/images/trainer1.jpeg" alt="trainer1">
+      <p>Age: 25 <br> Weight: 70 kg</p>
+    </div>
+
+    <div class="trainer-card">
+      <h4>Trainer 2</h4>
+      <img src="/images/trainer2.jpeg" alt="trainer2">
+      <p>Age: 26 <br> Weight: 65 kg</p>
+    </div>
+
+    <div class="trainer-card">
+      <h4>Trainer 3</h4>
+      <img src="/images/trainer3.jpeg" alt="trainer3">
+      <p>Age: 27 <br> Weight: 68 kg</p>
+    </div>
+
+    <div class="trainer-card">
+      <h4>Trainer 4</h4>
+      <img src="/images/trainer4.jpeg" alt="trainer4">
+      <p>Age: 28 <br> Weight: 60 kg</p>
+    </div>
+
+    <div class="trainer-card">
+      <h4>Trainer 5</h4>
+      <img src="/images/trainer5.jpeg" alt="trainer5">
+      <p>Age: 28 <br> Weight: 60 kg</p>
+    </div>
+
+  </div>
+</div>
+<!--timings-->
+    <div id="TIMINGS">
+        <h1 style="text-align: center; color: red;">GYM TIMINGS</h1>
+        <table style="width: 100%;">
+        <tr>
+            <th colspan="7">TIMINGS</th>
+        </tr>
+        <tr>
+            <td>MONDAY</td>
+            <td rowspan="6">5:30 Am - 10:30 Am</td>
+            <td rowspan="6">5:00 Pm - 9:30 Pm</td>
+        </tr>
+       <tr>
+            <td>TUESDAY</td>
+        </tr>
+        <tr>
+            <td>WEDNESDAY</td>
+        </tr>
+        <tr>
+            <td>THURSDAY</td>
+        </tr>
+        <tr>
+            <td>FRIDAY</td>
+        </tr>
+        <tr>
+            <td>SATURDAY</td>
+        </tr>
+    </table>
+    </div>
+    <!--contact us-->
+ <div id="CONTACT" class="contact-section">
+  <h3>CONTACT US</h3>
+  <p>Have questions or want to join? Reach out to <b>Vardhan Fitness Center</b> today!</p>
+
+  <p><b>Address:</b> Clock Tower, Gudur</p>
+  <p><b>Phone:</b> +91 9347361002</p>
+  <p><b>Email:</b> vardhanfitness@gmail.com</p>
+  <p><b>Timings:</b> Mon - Sat (5:30 AM - 10:30 AM | 5:00 PM - 9:30 PM)</p>
+
+  <h4>Send us a message</h4>
+  <form class="contact-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required placeholder="Enter Your Name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="Enter Your Email">
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter Your Number">
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" placeholder="Type message here"></textarea>
+
+    <input type="submit" value="Send">
+  </form>
+</div>
+
+<footer>
+  © 2025 Vardhan Fitness Center | Follow us on 
+  <a href="https://www.instagram.com/__mr.idiot_x?igsh=Y3d2czZzY3VzcDQ2">Instagram</a>
+</footer>
+
+    </div>
+</body>
+</html>
